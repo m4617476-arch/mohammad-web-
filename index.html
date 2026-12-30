@@ -1,81 +1,148 @@
 <!DOCTYPE html>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="script.js">
 <html lang="fa" dir="rtl">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#10130f">
-  <meta name="description" content="پورتفولیوی شخصی محمدحسین رفیعی؛ طراح وب و علاقه‌مند به برنامه‌نویسی.">
-  <title>محمدحسین رفیعی | طراح وب و برنامه‌نویس</title>
+  <meta name="theme-color" content="#10120f">
+  <meta name="description" content="وب‌سایت شخصی محمدحسین رفیعی؛ طراح وب و توسعه‌دهنده وب‌سایت با وردپرس و کدنویسی فرانت‌اند.">
+  <title>محمدحسین رفیعی | طراح وب</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
 <body>
-  <div class="page-glow glow-one"></div><div class="page-glow glow-two"></div>
+  <div class="page-noise" aria-hidden="true"></div>
   <header class="site-header">
-    <a class="brand" href="#home" aria-label="Mohammad Hossein home"><span class="brand-mark">M<span>R</span></span><span class="brand-name">MOHAMMAD<span>HOSSEIN</span></span></a>
-    <nav class="desktop-nav" aria-label="Main navigation">
+    <a class="brand" href="#home" aria-label="Mohammad Hossein Rafiei">
+      <span class="brand-mark">M<span>R</span></span>
+      <span class="brand-name">MOHAMMAD<span> RAFIEI</span></span>
+    </a>
+    <nav class="main-nav" id="mainNav">
       <a href="#home" data-fa="خانه" data-en="Home">خانه</a>
       <a href="#about" data-fa="درباره من" data-en="About">درباره من</a>
-      <a href="#work" data-fa="نمونه‌کارها" data-en="Work">نمونه‌کارها</a>
-      <a href="#skills" data-fa="مهارت‌ها" data-en="Skills">مهارت‌ها</a>
+      <a href="#projects" data-fa="نمونه‌کارها" data-en="Projects">نمونه‌کارها</a>
       <a href="#contact" data-fa="ارتباط" data-en="Contact">ارتباط</a>
     </nav>
     <div class="header-actions">
-      <button class="lang-switch" id="langToggle" type="button" aria-label="Switch language">EN <span>↗</span></button>
+      <button class="lang-switch" id="langSwitch" type="button" aria-label="Change language">EN</button>
       <a class="header-cta" href="#contact" data-fa="شروع همکاری" data-en="Let's talk">شروع همکاری</a>
-      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="باز کردن منو" aria-expanded="false">
+        <span></span><span></span>
+      </button>
     </div>
   </header>
 
   <main>
     <section class="hero section-wrap" id="home">
-      <div class="hero-copy reveal">
-        <div class="eyebrow"><span class="status-dot"></span><span data-fa="طراح وب و علاقه‌مند به برنامه‌نویسی" data-en="WEB DESIGNER & PROGRAMMING ENTHUSIAST">طراح وب و علاقه‌مند به برنامه‌نویسی</span></div>
-        <p class="hero-kicker" data-fa="سلام، من هستم" data-en="HELLO, I'M">سلام، من هستم</p>
-        <h1><span data-fa="محمدحسین" data-en="Mohammad">محمدحسین</span><br><em data-fa="رفیعی." data-en="Hossein.">رفیعی.</em></h1>
-        <p class="hero-description" data-fa="وب‌سایت‌هایی می‌سازم که زیبا، کاربردی و به‌یادماندنی هستند. عاشق تبدیل ایده‌ها به تجربه‌های دیجیتال ساده و حرفه‌ای‌ام." data-en="I build websites that feel clear, useful and memorable. I love turning ideas into thoughtful, polished digital experiences.">وب‌سایت‌هایی می‌سازم که زیبا، کاربردی و به‌یادماندنی هستند. عاشق تبدیل ایده‌ها به تجربه‌های دیجیتال ساده و حرفه‌ای‌ام.</p>
-        <div class="hero-actions"><a class="button button-primary" href="#work"><span data-fa="دیدن نمونه‌کارها" data-en="Explore my work">دیدن نمونه‌کارها</span><b>↗</b></a><a class="text-link" href="#about"><span data-fa="بیشتر درباره من" data-en="More about me">بیشتر درباره من</span><b>↓</b></a></div>
-        <div class="hero-meta"><div><strong>02<span>+</span></strong><small data-fa="سال طراحی سایت" data-en="Years in web design">سال طراحی سایت</small></div><i></i><div><strong>03<span>+</span></strong><small data-fa="سال تجربه پایتون" data-en="Years with Python">سال تجربه پایتون</small></div><i></i><div><strong>18</strong><small data-fa="سال سن" data-en="Years young">سال سن</small></div></div>
+      <div class="hero-content">
+        <div class="eyebrow"><span class="status-dot"></span><span data-fa="طراحی وب‌سایت و تجربه دیجیتال" data-en="WEB DESIGN & DIGITAL EXPERIENCE">طراحی وب‌سایت و تجربه دیجیتال</span></div>
+        <h1 data-fa="سلام، من<br><em>محمدحسین</em> هستم." data-en="Hi, I'm<br><em>Mohammad Hossein.</em>">سلام، من<br><em>محمدحسین</em> هستم.</h1>
+        <p class="hero-description" data-fa="طراح وب‌سایت؛ علاقه‌مند به ساخت تجربه‌های دیجیتال مدرن، کاربردی و چشم‌نواز. از ایده تا اجرای یک وب‌سایت حرفه‌ای." data-en="A web designer passionate about building modern, useful and visually refined digital experiences — from the first idea to a polished website.">طراح وب‌سایت؛ علاقه‌مند به ساخت تجربه‌های دیجیتال مدرن، کاربردی و چشم‌نواز. از ایده تا اجرای یک وب‌سایت حرفه‌ای.</p>
+        <div class="hero-buttons">
+          <a class="button button-primary" href="#projects"><span data-fa="مشاهده نمونه‌کارها" data-en="Explore projects">مشاهده نمونه‌کارها</span><span class="button-arrow">↗</span></a>
+          <a class="text-link" href="#about" data-fa="بیشتر درباره من" data-en="More about me">بیشتر درباره من</a>
+        </div>
+        <div class="hero-meta">
+          <div><strong>02<span>+</span></strong><small data-fa="سال تجربه طراحی وب" data-en="Years in web design">سال تجربه طراحی وب</small></div>
+          <div><strong>04</strong><small data-fa="پروژه منتخب" data-en="Selected projects">پروژه منتخب</small></div>
+        </div>
       </div>
-      <div class="hero-art reveal">
-        <div class="art-orbit orbit-a"></div><div class="art-orbit orbit-b"></div>
-        <div class="hero-monogram"><span>M</span><span>R</span><small>DESIGN / CODE</small></div>
-        <div class="floating-chip chip-top"><span class="chip-icon">✳</span><span>CREATIVE<br><b>DEVELOPER</b></span></div>
-        <div class="floating-chip chip-bottom"><span class="chip-icon">⌘</span><span>DESIGN<br><b>WITH PURPOSE</b></span></div>
-        <div class="art-caption">BASED ON CURIOSITY<br><span>BUILT WITH PASSION.</span></div>
+      <div class="hero-art" aria-label="Abstract decorative graphic">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="hero-core"><span>MR</span><i>DESIGN<br>WITH PURPOSE</i></div>
+        <span class="art-label art-label-top">CREATIVE / 2026</span>
+        <span class="art-label art-label-bottom">IDEA → DIGITAL</span>
+        <span class="art-cross">✳</span>
       </div>
-      <a class="scroll-cue" href="#about"><span></span><small data-fa="اسکرول کن" data-en="SCROLL TO EXPLORE">اسکرول کن</small></a>
+      <a class="scroll-cue" href="#about"><span data-fa="اسکرول کنید" data-en="SCROLL TO EXPLORE">اسکرول کنید</span><i></i></a>
     </section>
 
-    <section class="about section-wrap section-pad" id="about">
-      <div class="section-heading reveal"><span class="section-index">01 / ABOUT</span><h2 data-fa="درباره <em>من</em>" data-en="A little <em>about me</em>">درباره <em>من</em></h2></div>
-      <div class="about-grid">
-        <div class="about-lead reveal"><span class="quote-mark">“</span><h3 data-fa="کنجکاوی، خلاقیت و کدنویسی؛ سه چیزی که هر روز من را جلو می‌برند." data-en="Curiosity, creativity and code — three things that move me forward every day.">کنجکاوی، خلاقیت و کدنویسی؛ سه چیزی که هر روز من را جلو می‌برند.</h3></div>
-        <div class="about-body reveal"><p data-fa="من محمدحسین رفیعی، ۱۸ ساله و علاقه‌مند به دنیای طراحی وب و برنامه‌نویسی هستم. حدود دو سال است که طراحی و پیاده‌سازی وب‌سایت را دنبال می‌کنم و سه سال نیز با پایتون یاد می‌گیرم و تمرین می‌کنم." data-en="I'm Mohammad Hossein Rafiei, an 18-year-old web designer and programming enthusiast. I've spent around two years learning and building websites, alongside three years of learning and practicing Python.">من محمدحسین رفیعی، ۱۸ ساله و علاقه‌مند به دنیای طراحی وب و برنامه‌نویسی هستم. حدود دو سال است که طراحی و پیاده‌سازی وب‌سایت را دنبال می‌کنم و سه سال نیز با پایتون یاد می‌گیرم و تمرین می‌کنم.</p><p data-fa="از ساخت رابط‌های کاربری تمیز تا پیاده‌سازی وب‌سایت‌های واقعی، همیشه سعی می‌کنم جزئیات را جدی بگیرم و در هر پروژه چیز تازه‌ای یاد بگیرم." data-en="From crafting clean interfaces to building real-world websites, I care about the details and try to learn something new with every project.">از ساخت رابط‌های کاربری تمیز تا پیاده‌سازی وب‌سایت‌های واقعی، همیشه سعی می‌کنم جزئیات را جدی بگیرم و در هر پروژه چیز تازه‌ای یاد بگیرم.</p>
-          <div class="facts"><div><small data-fa="نام" data-en="NAME">نام</small><b data-fa="محمدحسین رفیعی" data-en="Mohammad Hossein Rafiei">محمدحسین رفیعی</b></div><div><small data-fa="حوزه فعالیت" data-en="FOCUS">حوزه فعالیت</small><b data-fa="طراحی وب و برنامه‌نویسی" data-en="Web design & development">طراحی وب و برنامه‌نویسی</b></div><div><small data-fa="مدرک" data-en="CERTIFICATE">مدرک</small><b>ICDL</b></div><div><small data-fa="تجربه" data-en="EXPERIENCE">تجربه</small><b data-fa="۲ سال طراحی وب · ۳ سال پایتون" data-en="2 years web · 3 years Python">۲ سال طراحی وب · ۳ سال پایتون</b></div></div>
+    <section class="about section-wrap" id="about">
+      <div class="section-heading reveal">
+        <span class="section-kicker">01 / ABOUT</span>
+        <h2 data-fa="ایده‌ها را به<br><em>تجربه تبدیل می‌کنم.</em>" data-en="Turning ideas into<br><em>digital experiences.</em>">ایده‌ها را به<br><em>تجربه تبدیل می‌کنم.</em></h2>
+      </div>
+      <div class="about-body reveal">
+        <p data-fa="من محمدحسین رفیعی هستم؛ طراح وب‌سایت با تمرکز بر طراحی رابط کاربری، وردپرس و ساخت صفحات واکنش‌گرا. برای من یک وب‌سایت خوب فقط ظاهر زیبا نیست؛ باید سریع، قابل‌استفاده و متناسب با هدف کسب‌وکار باشد." data-en="I'm Mohammad Hossein Rafiei, a web designer focused on user interfaces, WordPress and responsive websites. A good website is more than a beautiful look: it should be fast, usable and aligned with the business goal.">من محمدحسین رفیعی هستم؛ طراح وب‌سایت با تمرکز بر طراحی رابط کاربری، وردپرس و ساخت صفحات واکنش‌گرا. برای من یک وب‌سایت خوب فقط ظاهر زیبا نیست؛ باید سریع، قابل‌استفاده و متناسب با هدف کسب‌وکار باشد.</p>
+        <div class="skill-list">
+          <span>WordPress</span><span>Elementor</span><span>HTML</span><span>CSS</span><span>JavaScript <small>(Learning)</small></span><span>UI / UX</span>
         </div>
       </div>
     </section>
 
-    <section class="work section-wrap section-pad" id="work">
-      <div class="section-heading work-heading reveal"><div><span class="section-index">02 / SELECTED WORK</span><h2 data-fa="پروژه‌های <em>منتخب</em>" data-en="Selected <em>projects</em>">پروژه‌های <em>منتخب</em></h2></div><p data-fa="چند تجربه از مسیر یادگیری و طراحی من." data-en="A few projects from my design and learning journey.">چند تجربه از مسیر یادگیری و طراحی من.</p></div>
+    <section class="projects section-wrap" id="projects">
+      <div class="projects-heading reveal">
+        <div><span class="section-kicker">02 / SELECTED WORK</span><h2 data-fa="پروژه‌های <em>منتخب</em>" data-en="Selected <em>projects</em>">پروژه‌های <em>منتخب</em></h2></div>
+        <p data-fa="نگاهی به تعدادی از تجربه‌ها و تمرین‌های طراحی وب من." data-en="A selection of my web design work and practice projects.">نگاهی به تعدادی از تجربه‌ها و تمرین‌های طراحی وب من.</p>
+      </div>
       <div class="project-grid">
-        <article class="project-card project-svr reveal"><a class="project-visual visual-svr" href="https://svrautoparts.ir" target="_blank" rel="noopener noreferrer" aria-label="Open SVR project"><div class="visual-top"><span>LIVE WEBSITE</span><span>01 — 03</span></div><div class="svr-word">SVR<span>AUTO PARTS</span></div><div class="visual-bottom"><span>PARTS. PERFORMANCE. TRUST.</span><span class="visual-arrow">↗</span></div></a><div class="project-info"><div><span class="project-type" data-fa="فروشگاه اینترنتی · پروژه واقعی" data-en="E-COMMERCE · REAL PROJECT">فروشگاه اینترنتی · پروژه واقعی</span><h3>SVR Auto Parts</h3></div><a class="round-link" href="https://svrautoparts.ir" target="_blank" rel="noopener noreferrer" aria-label="Visit SVR">↗</a></div><p class="project-desc" data-fa="وب‌سایت حوزه لوازم یدکی خودرو؛ تجربه‌ای واقعی در طراحی یک کسب‌وکار آنلاین." data-en="An automotive spare-parts website — a real-world experience in designing for an online business.">وب‌سایت حوزه لوازم یدکی خودرو؛ تجربه‌ای واقعی در طراحی یک کسب‌وکار آنلاین.</p><div class="tags"><span>WordPress</span><span>Elementor</span><span>Web Design</span></div></article>
-        <article class="project-card project-bmw reveal"><a class="project-visual visual-bmw" href="https://m4617476-arch.github.io/bmw/" target="_blank" rel="noopener noreferrer" aria-label="Open BMW project"><div class="visual-top"><span>CONCEPT WEBSITE</span><span>02 — 03</span></div><div class="bmw-copy"><small>THE ULTIMATE DRIVING MACHINE</small><strong>BMW<span>.</span></strong><i>MAKE EVERY MOMENT COUNT.</i></div><div class="visual-bottom"><span>DESIGN EXPLORATION</span><span class="visual-arrow">↗</span></div></a><div class="project-info"><div><span class="project-type" data-fa="تمرین طراحی رابط کاربری" data-en="FRONT-END CONCEPT">تمرین طراحی رابط کاربری</span><h3>BMW Experience</h3></div><a class="round-link" href="https://m4617476-arch.github.io/bmw/" target="_blank" rel="noopener noreferrer" aria-label="Visit BMW project">↗</a></div><p class="project-desc" data-fa="یک تجربه مفهومی با الهام از هویت بصری و فضای برند BMW." data-en="A concept website inspired by BMW's visual identity and automotive aesthetic.">یک تجربه مفهومی با الهام از هویت بصری و فضای برند BMW.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></article>
-        <article class="project-card project-lambo reveal"><a class="project-visual visual-lambo" href="https://m4617476-arch.github.io/lamborgini-web-Exercise/" target="_blank" rel="noopener noreferrer" aria-label="Open Lamborghini project"><div class="visual-top"><span>CONCEPT WEBSITE</span><span>03 — 03</span></div><div class="lambo-copy"><small>BEYOND THE ORDINARY</small><strong>LAMBO<span>R</span>GHINI</strong><i>PURE DESIGN. PURE POWER.</i></div><div class="visual-bottom"><span>DESIGN EXPLORATION</span><span class="visual-arrow">↗</span></div></a><div class="project-info"><div><span class="project-type" data-fa="تمرین طراحی رابط کاربری" data-en="FRONT-END CONCEPT">تمرین طراحی رابط کاربری</span><h3>Lamborghini</h3></div><a class="round-link" href="https://m4617476-arch.github.io/lamborgini-web-Exercise/" target="_blank" rel="noopener noreferrer" aria-label="Visit Lamborghini project">↗</a></div><p class="project-desc" data-fa="طراحی مفهومی با تمرکز بر حس لوکس، جسارت بصری و معرفی محصول." data-en="A visual concept focused on luxury, bold aesthetics and product storytelling.">طراحی مفهومی با تمرکز بر حس لوکس، جسارت بصری و معرفی محصول.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></article>
+        <article class="project-card project-featured reveal">
+          <a class="project-visual visual-svr" href="https://svrautoparts.ir" target="_blank" rel="noopener noreferrer" aria-label="مشاهده وب‌سایت SVR">
+            <div class="visual-top"><span>SVR AUTO PARTS</span><span>01 — 04</span></div>
+            <div class="svr-wordmark">SVR<span>.</span></div>
+            <div class="svr-sub" data-fa="قطعات خودرو، با اصالت و اطمینان" data-en="AUTOMOTIVE PARTS · TRUSTED QUALITY">قطعات خودرو، با اصالت و اطمینان</div>
+            <div class="visual-bottom"><span>BUSINESS WEBSITE</span><span class="visual-arrow">↗</span></div>
+          </a>
+          <div class="project-info"><div><span class="project-type" data-fa="پروژه واقعی" data-en="LIVE CLIENT PROJECT">پروژه واقعی</span><h3>SVR Auto Parts</h3></div><a class="round-link" href="https://svrautoparts.ir" target="_blank" rel="noopener noreferrer" aria-label="Visit SVR">↗</a></div>
+          <p class="project-desc" data-fa="طراحی و پیاده‌سازی وب‌سایت فروشگاهی و معرفی محصولات لوازم یدکی خودرو." data-en="A business website for presenting automotive spare parts and products.">طراحی و پیاده‌سازی وب‌سایت فروشگاهی و معرفی محصولات لوازم یدکی خودرو.</p>
+          <div class="tags"><span>WordPress</span><span>Elementor</span><span>WooCommerce</span></div>
+        </article>
+
+        <article class="project-card reveal">
+          <a class="project-visual visual-bmw" href="https://m4617476-arch.github.io/bmw/" target="_blank" rel="noopener noreferrer" aria-label="مشاهده پروژه BMW">
+            <div class="visual-top"><span>BMW / AUTOMOTIVE</span><span>02 — 04</span></div>
+            <div class="bmw-emblem"><span>BMW</span></div>
+            <div class="bmw-copy">THE<br>ULTIMATE<br><b>DRIVING.</b></div>
+            <div class="visual-bottom"><span>BRAND CONCEPT</span><span class="visual-arrow">↗</span></div>
+          </a>
+          <div class="project-info"><div><span class="project-type" data-fa="پروژه تمرینی" data-en="PRACTICE PROJECT">پروژه تمرینی</span><h3>BMW Experience</h3></div><a class="round-link" href="https://m4617476-arch.github.io/bmw/" target="_blank" rel="noopener noreferrer" aria-label="Visit BMW project">↗</a></div>
+          <p class="project-desc" data-fa="تمرین طراحی یک صفحه معرفی برند خودرو با حال‌وهوای مدرن و اسپرت." data-en="A modern, sporty automotive brand landing-page concept.">تمرین طراحی یک صفحه معرفی برند خودرو با حال‌وهوای مدرن و اسپرت.</p>
+          <div class="tags"><span>HTML</span><span>CSS</span><span>Responsive</span></div>
+        </article>
+
+        <article class="project-card reveal">
+          <a class="project-visual visual-lambo" href="https://m4617476-arch.github.io/lamborgini-web-Exercise/" target="_blank" rel="noopener noreferrer" aria-label="مشاهده پروژه Lamborghini">
+            <div class="visual-top"><span>LAMBORGHINI</span><span>03 — 04</span></div>
+            <div class="lambo-mark">L<span>◆</span></div>
+            <div class="lambo-copy">BEYOND<br><em>THE LIMIT.</em></div>
+            <div class="visual-bottom"><span>PERFORMANCE CONCEPT</span><span class="visual-arrow">↗</span></div>
+          </a>
+          <div class="project-info"><div><span class="project-type" data-fa="پروژه تمرینی" data-en="PRACTICE PROJECT">پروژه تمرینی</span><h3>Lamborghini</h3></div><a class="round-link" href="https://m4617476-arch.github.io/lamborgini-web-Exercise/" target="_blank" rel="noopener noreferrer" aria-label="Visit Lamborghini project">↗</a></div>
+          <p class="project-desc" data-fa="طراحی مفهومی با الهام از هویت جسورانه و عملکردمحور برند لامبورگینی." data-en="A bold, performance-inspired landing-page concept for Lamborghini.">طراحی مفهومی با الهام از هویت جسورانه و عملکردمحور برند لامبورگینی.</p>
+          <div class="tags"><span>HTML</span><span>CSS</span><span>UI Design</span></div>
+        </article>
+
+        <article class="project-card reveal">
+          <a class="project-visual visual-estora" href="https://m4617476-arch.github.io/amlak-web/" target="_blank" rel="noopener noreferrer" aria-label="مشاهده پروژه ESTORA">
+            <div class="visual-top"><span>ESTORA / REAL ESTATE</span><span>04 — 04</span></div>
+            <div class="estora-copy"><small>FIND YOUR DREAM HOME</small><strong>ESTORA<span>.</span></strong><i>YOUR HOME. YOUR FUTURE.</i></div>
+            <div class="visual-bottom"><span>REAL ESTATE WEBSITE</span><span class="visual-arrow">↗</span></div>
+          </a>
+          <div class="project-info"><div><span class="project-type" data-fa="پروژه طراحی وب" data-en="WEB DESIGN PROJECT">پروژه طراحی وب</span><h3>ESTORA Real Estate</h3></div><a class="round-link" href="https://m4617476-arch.github.io/amlak-web/" target="_blank" rel="noopener noreferrer" aria-label="Visit ESTORA">↗</a></div>
+          <p class="project-desc" data-fa="طراحی وب‌سایت املاک با تمرکز بر معرفی و نمایش حرفه‌ای فایل‌های ملکی." data-en="A real-estate website focused on presenting properties in a clear, modern way.">طراحی وب‌سایت املاک با تمرکز بر معرفی و نمایش حرفه‌ای فایل‌های ملکی.</p>
+          <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+        </article>
       </div>
     </section>
 
-    <section class="skills section-wrap section-pad" id="skills">
-      <div class="section-heading reveal"><span class="section-index">03 / TOOLKIT</span><h2 data-fa="چیزهایی که با آن‌ها <em>می‌سازم</em>" data-en="Tools I use to <em>create</em>">چیزهایی که با آن‌ها <em>می‌سازم</em></h2></div>
-      <div class="skills-layout"><p class="skills-intro reveal" data-fa="ابزارها برای من راهی هستند برای تبدیل ایده به تجربه‌ای قابل استفاده. این‌ها بخشی از ابزارهایی‌اند که با آن‌ها کار می‌کنم و یاد می‌گیرم." data-en="Tools are how I turn ideas into useful experiences. These are some of the technologies I work with and continue to learn.">ابزارها برای من راهی هستند برای تبدیل ایده به تجربه‌ای قابل استفاده. این‌ها بخشی از ابزارهایی‌اند که با آن‌ها کار می‌کنم و یاد می‌گیرم.</p><div class="skill-list reveal"><div><span>01</span><b>HTML5 / CSS3</b><small>WEB FOUNDATION</small></div><div><span>02</span><b>JavaScript</b><small>INTERACTION</small></div><div><span>03</span><b>WordPress</b><small>CONTENT MANAGEMENT</small></div><div><span>04</span><b>Elementor</b><small>WEB BUILDING</small></div><div><span>05</span><b>Python</b><small>PROGRAMMING</small></div><div><span>06</span><b>ICDL</b><small>DIGITAL SKILLS</small></div></div></div>
+    <section class="contact section-wrap" id="contact">
+      <div class="contact-panel reveal">
+        <span class="section-kicker">03 / GET IN TOUCH</span>
+        <h2 data-fa="پروژه بعدی شما<br><em>از یک گفتگو شروع می‌شود.</em>" data-en="Your next project<br><em>starts with a conversation.</em>">پروژه بعدی شما<br><em>از یک گفتگو شروع می‌شود.</em></h2>
+        <p data-fa="برای طراحی وب‌سایت یا همکاری، خوشحال می‌شوم پیام شما را دریافت کنم." data-en="Have a website in mind? I'd be happy to hear about it.">برای طراحی وب‌سایت یا همکاری، خوشحال می‌شوم پیام شما را دریافت کنم.</p>
+        <a class="button button-primary" href="mailto:m4617476@gmail.com"><span>m4617476@gmail.com</span><span class="button-arrow">↗</span></a>
+      </div>
     </section>
-
-    <section class="contact section-wrap section-pad" id="contact"><div class="contact-panel reveal"><span class="section-index">04 / GET IN TOUCH</span><p data-fa="یک ایده در ذهن داری؟" data-en="HAVE A PROJECT IN MIND?">یک ایده در ذهن داری؟</p><h2 data-fa="بیایید چیزی <em>عالی</em> بسازیم." data-en="Let's build something <em>great</em>.">بیایید چیزی <em>عالی</em> بسازیم.</h2><a class="contact-email" href="mailto:m4617476@gmail.com">m4617476@gmail.com <span>↗</span></a><div class="contact-bottom"><span data-fa="برای همکاری و پروژه‌های جدید در دسترسم." data-en="Available for collaborations and new projects.">برای همکاری و پروژه‌های جدید در دسترسم.</span><a href="#home" data-fa="بازگشت به بالا ↑" data-en="BACK TO TOP ↑">بازگشت به بالا ↑</a></div></div></section>
   </main>
-  <footer class="footer section-wrap"><a class="brand" href="#home"><span class="brand-mark">M<span>R</span></span><span class="brand-name">MOHAMMAD<span>HOSSEIN</span></span></a><p>© <span id="year"></span> Mohammad Hossein Rafiei. <span data-fa="ساخته‌شده با علاقه." data-en="Made with curiosity.">ساخته‌شده با علاقه.</span></p><span class="footer-note">DESIGN · DEVELOP · LEARN</span></footer>
+
+  <footer class="site-footer section-wrap">
+    <a class="footer-brand" href="#home">MR<span>.</span></a>
+    <span data-fa="طراحی و ساخته‌شده با علاقه" data-en="Designed and built with care">طراحی و ساخته‌شده با علاقه</span>
+    <span>© <span id="year"></span> MOHAMMAD RAFIEI</span>
+  </footer>
 </body>
 </html>
